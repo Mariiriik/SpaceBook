@@ -1,0 +1,9 @@
+{
+  "openHour": 9,
+  "closeHour": 20,
+  "minHours": 1,
+  "maxHours": 8,
+  "weekendFactor": 1.2,
+  "discountFromHours": 4,
+  "discountRate": 0.1
+}

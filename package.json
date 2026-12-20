@@ -1,0 +1,1 @@
+{"name":"spacebook-practice","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"node server/index.js","dev:vite":"vite --host 127.0.0.1","build":"vite build","start":"node server/index.js --dist","test:e2e":"playwright test"},"devDependencies":{"vite":"6.3.5","@playwright/test":"1.56.1"}}

@@ -1,0 +1,3 @@
+// Supplied HTTP adapter. Use e.status to distinguish 409 / 422 / 404.
+async function request(path,options={}){const res=await fetch('/api'+path,{...options,headers:{'Content-Type':'application/json',...options.headers}});const data=await res.json();if(!res.ok){const e=new Error(data.message||'Ошибка сервера');e.status=res.status;throw e}return data}
+export const api={spaces:()=>request('/spaces'),space:id=>request('/spaces/'+id),services:()=>request('/services'),tariffs:()=>request('/tariffs'),meta:()=>request('/meta'),bookings:(query={})=>request('/bookings?'+new URLSearchParams(query)),booking:id=>request('/bookings/'+id),createBooking:draft=>request('/bookings',{method:'POST',body:JSON.stringify(draft)})};

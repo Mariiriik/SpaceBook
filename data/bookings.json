@@ -1,0 +1,20 @@
+[
+  {
+    "spaceId": 2,
+    "dayOffset": "weekday",
+    "startHour": 12,
+    "hours": 2
+  },
+  {
+    "spaceId": 4,
+    "dayOffset": "weekend",
+    "startHour": 10,
+    "hours": 3
+  },
+  {
+    "spaceId": 6,
+    "dayOffset": "weekday",
+    "startHour": 15,
+    "hours": 2
+  }
+]

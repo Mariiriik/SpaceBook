@@ -1,0 +1,232 @@
+[
+  {
+    "id": 1,
+    "type": "desk",
+    "name": "Рабочее место «Север»",
+    "hourlyRate": 350,
+    "capacity": 1,
+    "services": [],
+    "description": "Рабочее место: Wi-Fi, розетки, удобная мебель. Зона 1."
+  },
+  {
+    "id": 2,
+    "type": "meeting",
+    "name": "Переговорная «Север»",
+    "hourlyRate": 1200,
+    "capacity": 6,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Переговорная: Wi-Fi, розетки, удобная мебель. Зона 1."
+  },
+  {
+    "id": 3,
+    "type": "office",
+    "name": "Кабинет «Север»",
+    "hourlyRate": 800,
+    "capacity": 2,
+    "services": [
+      "coffee"
+    ],
+    "description": "Кабинет: Wi-Fi, розетки, удобная мебель. Зона 1."
+  },
+  {
+    "id": 4,
+    "type": "hall",
+    "name": "Конференц-зал «Север»",
+    "hourlyRate": 2500,
+    "capacity": 20,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Конференц-зал: Wi-Fi, розетки, удобная мебель. Зона 1."
+  },
+  {
+    "id": 5,
+    "type": "desk",
+    "name": "Рабочее место «Центр»",
+    "hourlyRate": 350,
+    "capacity": 1,
+    "services": [],
+    "description": "Рабочее место: Wi-Fi, розетки, удобная мебель. Зона 2."
+  },
+  {
+    "id": 6,
+    "type": "meeting",
+    "name": "Переговорная «Центр»",
+    "hourlyRate": 1200,
+    "capacity": 6,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Переговорная: Wi-Fi, розетки, удобная мебель. Зона 2."
+  },
+  {
+    "id": 7,
+    "type": "office",
+    "name": "Кабинет «Центр»",
+    "hourlyRate": 800,
+    "capacity": 2,
+    "services": [
+      "coffee"
+    ],
+    "description": "Кабинет: Wi-Fi, розетки, удобная мебель. Зона 2."
+  },
+  {
+    "id": 8,
+    "type": "hall",
+    "name": "Конференц-зал «Центр»",
+    "hourlyRate": 2500,
+    "capacity": 20,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Конференц-зал: Wi-Fi, розетки, удобная мебель. Зона 2."
+  },
+  {
+    "id": 9,
+    "type": "desk",
+    "name": "Рабочее место «Восток»",
+    "hourlyRate": 350,
+    "capacity": 1,
+    "services": [],
+    "description": "Рабочее место: Wi-Fi, розетки, удобная мебель. Зона 3."
+  },
+  {
+    "id": 10,
+    "type": "meeting",
+    "name": "Переговорная «Восток»",
+    "hourlyRate": 1200,
+    "capacity": 6,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Переговорная: Wi-Fi, розетки, удобная мебель. Зона 3."
+  },
+  {
+    "id": 11,
+    "type": "office",
+    "name": "Кабинет «Восток»",
+    "hourlyRate": 800,
+    "capacity": 2,
+    "services": [
+      "coffee"
+    ],
+    "description": "Кабинет: Wi-Fi, розетки, удобная мебель. Зона 3."
+  },
+  {
+    "id": 12,
+    "type": "hall",
+    "name": "Конференц-зал «Восток»",
+    "hourlyRate": 2500,
+    "capacity": 20,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Конференц-зал: Wi-Fi, розетки, удобная мебель. Зона 3."
+  },
+  {
+    "id": 13,
+    "type": "desk",
+    "name": "Рабочее место «Запад»",
+    "hourlyRate": 350,
+    "capacity": 1,
+    "services": [],
+    "description": "Рабочее место: Wi-Fi, розетки, удобная мебель. Зона 4."
+  },
+  {
+    "id": 14,
+    "type": "meeting",
+    "name": "Переговорная «Запад»",
+    "hourlyRate": 1200,
+    "capacity": 6,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Переговорная: Wi-Fi, розетки, удобная мебель. Зона 4."
+  },
+  {
+    "id": 15,
+    "type": "office",
+    "name": "Кабинет «Запад»",
+    "hourlyRate": 800,
+    "capacity": 2,
+    "services": [
+      "coffee"
+    ],
+    "description": "Кабинет: Wi-Fi, розетки, удобная мебель. Зона 4."
+  },
+  {
+    "id": 16,
+    "type": "hall",
+    "name": "Конференц-зал «Запад»",
+    "hourlyRate": 2500,
+    "capacity": 20,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Конференц-зал: Wi-Fi, розетки, удобная мебель. Зона 4."
+  },
+  {
+    "id": 17,
+    "type": "desk",
+    "name": "Рабочее место «Парк»",
+    "hourlyRate": 350,
+    "capacity": 1,
+    "services": [],
+    "description": "Рабочее место: Wi-Fi, розетки, удобная мебель. Зона 5."
+  },
+  {
+    "id": 18,
+    "type": "meeting",
+    "name": "Переговорная «Парк»",
+    "hourlyRate": 1200,
+    "capacity": 6,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Переговорная: Wi-Fi, розетки, удобная мебель. Зона 5."
+  },
+  {
+    "id": 19,
+    "type": "office",
+    "name": "Кабинет «Парк»",
+    "hourlyRate": 800,
+    "capacity": 2,
+    "services": [
+      "coffee"
+    ],
+    "description": "Кабинет: Wi-Fi, розетки, удобная мебель. Зона 5."
+  },
+  {
+    "id": 20,
+    "type": "hall",
+    "name": "Конференц-зал «Парк»",
+    "hourlyRate": 2500,
+    "capacity": 20,
+    "services": [
+      "projector",
+      "coffee",
+      "board"
+    ],
+    "description": "Конференц-зал: Wi-Fi, розетки, удобная мебель. Зона 5."
+  }
+]
